@@ -29,7 +29,7 @@ Lleva el misterio, el espiritismo y la adivinación a tus partidas de **Foundry 
 2. Pega este enlace en **Manifest URL**:
 
 ```text
-[https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json](https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json)
+https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json
 ```
 
 3. Pulsa **Install**.
