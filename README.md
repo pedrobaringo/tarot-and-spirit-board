@@ -20,8 +20,8 @@ Lleva el misterio, el espiritismo y la adivinación a tus partidas de **Foundry 
   - **5 Cartas (Cruz):** visión equilibrada de una situación.
   - **7 Cartas (Herradura):** recorrido amplio de causas, influencias y desenlace.
   - **10 Cartas (Cruz Celta):** lectura completa y detallada.
-- **Volteo directo en la mesa:** las cartas se reparten boca abajo con sonido de reparto y se pueden ir descubriendo una a una haciendo clic sobre ellas.
-- **Recogida y barajado en un clic:** cuando termina la lectura, volver a usar el control recoge las cartas de la mesa, las devuelve al mazo y baraja con su sonido correspondiente para dejarlo todo listo para la siguiente tirada.
+- **Volteo directo en la mesa:** las cartas se reparten boca abajo con sonido de reparto y se pueden ir descubriendo una a una haciendo clic izquierdo sobre ellas.
+- **Recogida y barajado en un clic:** cuando termina la lectura, hacer clic derecho en la imagen de la baraja recoge las cartas de la mesa, las devuelve al mazo y baraja con su sonido correspondiente para dejarlo todo listo para la siguiente tirada.
 
 ## Cómo instalarlo
 
@@ -37,5 +37,5 @@ Lleva el misterio, el espiritismo y la adivinación a tus partidas de **Foundry 
 
 ## Primeros pasos
 
-- **Para usar la Ouija:** abre la ventana de control del tablero, elige una respuesta rápida o escribe el mensaje que quieras transmitir y pulsa **Intro**.
-- **Para hacer una lectura de Tarot:** con la mesa vacía, abre el selector de tirada y escoge cuántas cartas quieres repartir. Ve descubriendo cada carta al hacer clic sobre ella y, cuando acabes, vuelve a activar el control para recoger y barajar el mazo.
+- **Para usar la Ouija:** haz **clic derecho** sobre la tablilla para activar su macro y abrir la ventana de control, elige una respuesta rápida o escribe el mensaje que quieras transmitir y pulsa **Intro**.
+- **Para hacer una lectura de Tarot:** con la mesa vacía, haz **clic derecho** en la imagen de la baraja para abrir el selector de tirada y escoge cuántas cartas quieres repartir. Haz **clic izquierdo** sobre cada carta para activar su macro y descubrirla; cuando acabes, vuelve a hacer **clic derecho** en la imagen de la baraja para recoger y barajar el mazo.
