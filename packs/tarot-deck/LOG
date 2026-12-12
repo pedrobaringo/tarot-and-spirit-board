@@ -1,0 +1,8 @@
+2026/12/12-13:07:01.413 48e0 Recovering log #1617
+2026/12/12-13:07:01.418 48e0 Delete type=0 #1617
+2026/12/12-13:07:01.418 48e0 Delete type=3 #1615
+2026/12/12-13:08:28.779 3bc8 Level-0 table #1623: started
+2026/12/12-13:08:28.779 3bc8 Level-0 table #1623: 0 bytes OK
+2026/12/12-13:08:28.782 3bc8 Delete type=0 #1621
+2026/12/12-13:08:28.794 3bc8 Manual compaction at level-0 from '!cards!DYtzq2QymPkYKxjr' @ 72057594037927935 : 1 .. '!cards.cards!uB9pyu4191VIdmOq.znAWc9A137Fuw5uD' @ 0 : 0; will stop at (end)
+2026/12/12-13:08:28.795 3bc8 Manual compaction at level-1 from '!cards!DYtzq2QymPkYKxjr' @ 72057594037927935 : 1 .. '!cards.cards!uB9pyu4191VIdmOq.znAWc9A137Fuw5uD' @ 0 : 0; will stop at (end)

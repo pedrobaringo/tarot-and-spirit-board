@@ -1,0 +1,15 @@
+2026/12/12-12:53:52.309 4018 Recovering log #1613
+2026/12/12-12:53:52.320 4018 Delete type=0 #1613
+2026/12/12-12:53:52.320 4018 Delete type=3 #1611
+2026/12/12-13:06:17.572 3bc8 Level-0 table #1618: started
+2026/12/12-13:06:17.574 3bc8 Level-0 table #1618: 16295 bytes OK
+2026/12/12-13:06:17.576 3bc8 Delete type=0 #1616
+2026/12/12-13:06:17.576 3bc8 Manual compaction at level-0 from '!cards!DYtzq2QymPkYKxjr' @ 72057594037927935 : 1 .. '!cards.cards!uB9pyu4191VIdmOq.znAWc9A137Fuw5uD' @ 0 : 0; will stop at (end)
+2026/12/12-13:06:17.586 3bc8 Manual compaction at level-1 from '!cards!DYtzq2QymPkYKxjr' @ 72057594037927935 : 1 .. '!cards.cards!uB9pyu4191VIdmOq.znAWc9A137Fuw5uD' @ 0 : 0; will stop at '!cards.cards!uB9pyu4191VIdmOq.zWdlsjYVgV1ldsDo' @ 625 : 0
+2026/12/12-13:06:17.586 3bc8 Compacting 1@1 + 1@2 files
+2026/12/12-13:06:17.591 3bc8 Generated table #1619@1: 158 keys, 27651 bytes
+2026/12/12-13:06:17.591 3bc8 Compacted 1@1 + 1@2 files => 27651 bytes
+2026/12/12-13:06:17.593 3bc8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/12-13:06:17.594 3bc8 Delete type=2 #1606
+2026/12/12-13:06:17.594 3bc8 Delete type=2 #1618
+2026/12/12-13:06:17.599 3bc8 Manual compaction at level-1 from '!cards.cards!uB9pyu4191VIdmOq.zWdlsjYVgV1ldsDo' @ 625 : 0 .. '!cards.cards!uB9pyu4191VIdmOq.znAWc9A137Fuw5uD' @ 0 : 0; will stop at (end)

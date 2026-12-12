@@ -1,0 +1,73 @@
+{
+  "id": "tarot-and-spirit-board",
+  "title": "Tarot and Spirit Board",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "monks-active-tiles",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Pedro Baringo",
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "macros-tarot",
+      "label": "Macros Tarot",
+      "path": "packs/macros-tarot",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "scenes-tarot-and-spirit-board",
+      "label": "Scenes Tarot and Spirit Board",
+      "path": "packs/scenes-tarot-and-spirit-board",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "tarot-deck",
+      "label": "Tarot Deck",
+      "path": "packs/tarot-deck",
+      "type": "Cards",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "escenas-tarot-y-ouija",
+      "label": "Escenas Tarot y Ouija",
+      "path": "packs/escenas-tarot-y-ouija",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "url": "https://github.com/pedrobaringo/tarot-and-spirit-board",
+  "manifest": "https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json",
+  "download": "https://github.com/pedrobaringo/tarot-and-spirit-board/releases/download/1.0.0/tarot-and-spirit-board.zip"
+}

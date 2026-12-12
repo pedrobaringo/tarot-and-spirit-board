@@ -1,0 +1,15 @@
+2026/12/12-12:53:52.286 48e0 Recovering log #1620
+2026/12/12-12:53:52.292 48e0 Delete type=0 #1620
+2026/12/12-12:53:52.292 48e0 Delete type=3 #1618
+2026/12/12-13:06:17.563 3bc8 Level-0 table #1626: started
+2026/12/12-13:06:17.565 3bc8 Level-0 table #1626: 12597 bytes OK
+2026/12/12-13:06:17.568 3bc8 Delete type=0 #1624
+2026/12/12-13:06:17.576 3bc8 Manual compaction at level-0 from '!macros!MQa559DbZRB1ZmuD' @ 72057594037927935 : 1 .. '!macros!k1Rcop0TpuAmwnfi' @ 0 : 0; will stop at (end)
+2026/12/12-13:06:17.576 3bc8 Manual compaction at level-1 from '!macros!MQa559DbZRB1ZmuD' @ 72057594037927935 : 1 .. '!macros!k1Rcop0TpuAmwnfi' @ 0 : 0; will stop at '!macros!k1Rcop0TpuAmwnfi' @ 46 : 1
+2026/12/12-13:06:17.576 3bc8 Compacting 1@1 + 1@2 files
+2026/12/12-13:06:17.579 3bc8 Generated table #1627@1: 3 keys, 12597 bytes
+2026/12/12-13:06:17.579 3bc8 Compacted 1@1 + 1@2 files => 12597 bytes
+2026/12/12-13:06:17.581 3bc8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/12-13:06:17.581 3bc8 Delete type=2 #1622
+2026/12/12-13:06:17.581 3bc8 Delete type=2 #1626
+2026/12/12-13:06:17.599 3bc8 Manual compaction at level-1 from '!macros!k1Rcop0TpuAmwnfi' @ 46 : 1 .. '!macros!k1Rcop0TpuAmwnfi' @ 0 : 0; will stop at (end)
