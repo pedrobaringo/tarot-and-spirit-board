@@ -29,11 +29,12 @@ Lleva el misterio, el espiritismo y la adivinación a tus partidas de **Foundry 
 2. Pega este enlace en **Manifest URL**:
 
 ```text
-https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json
+[https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json](https://github.com/pedrobaringo/tarot-and-spirit-board/releases/latest/download/module.json)
 ```
 
 3. Pulsa **Install**.
 4. Entra en tu mundo, abre **Game Settings** → **Manage Modules**, activa **Tarot y Tablero Espiritual** y guarda los cambios.
+5. Para importar las escenas, abre la pestaña de **Compendios**, localiza el **compendio de aventura** del módulo e impórtalo en tu mundo para tenerlo todo listo de una sola vez.
 
 ## Primeros pasos
 
